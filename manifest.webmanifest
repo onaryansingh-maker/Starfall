@@ -1,0 +1,9 @@
+{
+  "name": "Starfall Arcade",
+  "short_name": "Starfall",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b1b",
+  "theme_color": "#070b1b",
+  "description": "Cosmic survival arcade game"
+}
